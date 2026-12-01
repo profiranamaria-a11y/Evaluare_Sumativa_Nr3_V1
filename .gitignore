@@ -1,0 +1,4 @@
+*.log
+!important.log
+build/
+config.local
